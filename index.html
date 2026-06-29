@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seiryo Baseball</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0b1320;
+        color: #e6edf3;
+        font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+      }
+      #app {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100%;
+        gap: 8px;
+        padding: 12px;
+      }
+      #game {
+        background: #04101f;
+        border: 1px solid #1c2c44;
+        border-radius: 8px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+        max-width: 100%;
+        height: auto;
+        touch-action: none;
+      }
+      .hint {
+        font-size: 12px;
+        color: #7d8da3;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="800" height="600"></canvas>
+      <div class="hint">キーボード操作。詳しくはゲーム内の表示と README を参照。</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
